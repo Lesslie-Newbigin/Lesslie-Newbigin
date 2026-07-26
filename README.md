@@ -1,24 +1,24 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=LESSLIE%20NEWBIGIN&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20Researcher%20%7C%20Ethical%20Hacker%20%7C%20Red%20Team%20Enthusiast&descAlignY=62&descSize=15" width="100%"/>
-</div>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=LESSLIE%20NEWBIGIN&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Cybersecurity%20Researcher%20%7C%20Ethical%20Hacker%20%7C%20IoT%20Security%20Builder&descAlignY=58&descSize=16" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=800&lines=COFPS+Certified+%7C+Fortinet+NSE-3+FCA;Ethical+Hacker+%7C+Penetration+Tester;Network+Security+%7C+IoT+Security;NCRP+Volunteer+%7C+Tiruppur+Cyber+Crime+Wing)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=800&lines=COFPS+Certified+%7C+Fortinet+NSE-3+FCA;CLLMSE+%7C+Certified+LLM+Security+Expert;Ethical+Hacker+%7C+Penetration+Tester;Building+CheCore+%E2%80%94+ESP32+Offensive+Security+Toolkit)](https://readme-typing-svg.demolab.com)
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Lesslie-Newbigin&color=70a5fd&style=for-the-badge&label=PROFILE+VIEWS)
 &nbsp;
 ![Followers](https://img.shields.io/github/followers/Lesslie-Newbigin?style=for-the-badge&color=bf91f3&labelColor=0d1117&label=FOLLOWERS)
+&nbsp;
+![Stars](https://img.shields.io/github/stars/Lesslie-Newbigin?style=for-the-badge&color=38BDAE&labelColor=0d1117&label=STARS)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 👾 About Me
 
-<img align="right" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ```python
 #!/usr/bin/env python3
@@ -28,18 +28,18 @@ class CyberSecurityResearcher:
     identity = {
         "name"     : "Lesslie Newbigin",
         "alias"    : "0xLesslie",
-        "location" : "Tiruppur, Tamil Nadu, India",
+        "location" : "Tamil Nadu, India",
         "contact"  : "lessliehkrl@gmail.com",
     }
 
     certifications = [
-        "[DONE] COFPS - Certified Online Fraud Prevention Specialist",
-        "[DONE] CLLMSE- Certified LLM security Expert",
+        "[DONE] COFPS  - Certified Online Fraud Prevention Specialist",
+        "[DONE] CLLMSE - Certified LLM Security Expert",
         "[DONE] Fortinet NSE-3 FCA - Network Security Expert",
-        "[DONE] Lean Six Sigma AI Yellow Belt (UNITAR)",
+        "[DONE] Lean Six Sigma AI Yellow Belt (UNITAR & HP)",
+        "[DONE] HAM Amateur Radio License",
         "[DONE] 10+ Certs - UNITAR, HP & Partners",
-        "[WIP]  CEH - Certified Ethical Hacker",
-        "[WIP]  HAM Amateur Radio License",
+        "[WIP]  CEH - Certified Ethical Hacker (EC-Council)",
     ]
 
     toolkit = [
@@ -47,46 +47,41 @@ class CyberSecurityResearcher:
         "Wireshark", "Metasploit", "ESP32",
     ]
 
-    volunteering = [
-        "NCRP National Volunteer    -> May 2025 - Present",
-        "Tiruppur Cyber Crime Wing  -> Dec 2025 - Present",
-    ]
-
-    currently_building = "CheCore - Offensive Security Toolkit"
+    currently_building = "CheCore v13 - ESP32 Offensive Security Toolkit (CYTRIXX)"
 
     def motto(self):
         return "Learn -> Enumerate -> Exploit -> Patch -> Repeat"
+
+
+if __name__ == "__main__":
+    me = CyberSecurityResearcher()
+    print(me.motto())
 ```
 
 <br clear="right"/>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🏅 Certifications
 
 <div align="center">
 
-### Completed
+### ✅ Completed
 
 [![COFPS](https://img.shields.io/badge/COFPS-Certified_Online_Fraud_Prevention_Specialist-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Lesslie-Newbigin)
-
+[![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified_LLM_Security_Expert-009688?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Lesslie-Newbigin)
 [![NSE3](https://img.shields.io/badge/Fortinet_NSE--3_FCA-Network_Security_Expert-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://github.com/Lesslie-Newbigin)
-
+[![HAM](https://img.shields.io/badge/HAM_Radio-Licensed_Amateur_Operator-FF6600?style=for-the-badge&logo=rss&logoColor=white)](https://github.com/Lesslie-Newbigin)
 [![UNITAR](https://img.shields.io/badge/Lean_Six_Sigma_AI-Yellow_Belt_%7C_UNITAR-f5a623?style=for-the-badge&logo=academia&logoColor=black)](https://github.com/Lesslie-Newbigin)
-
 [![CERTS](https://img.shields.io/badge/10%2B_Certifications-UNITAR_%7C_HP_%7C_Partners-0075ca?style=for-the-badge&logo=coursera&logoColor=white)](https://github.com/Lesslie-Newbigin)
 
-![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified%20Large%20Language%20Model%20Security%20Expert-009688?style=for-the-badge)
-
-### In Progress
+### 🔄 In Progress
 
 [![CEH](https://img.shields.io/badge/CEH-Certified_Ethical_Hacker_%7C_EC--Council-7B2FBE?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/Lesslie-Newbigin)
 
-[![HAM](https://img.shields.io/badge/HAM_Radio-Amateur_Radio_License-FF6600?style=for-the-badge&logo=rss&logoColor=white)](https://github.com/Lesslie-Newbigin)
-
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🛠️ Tech Arsenal
 
@@ -107,11 +102,6 @@ class CyberSecurityResearcher:
 ![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
-**Certified Platforms**
-
-![Fortinet](https://img.shields.io/badge/Fortinet_NSE--3-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![COFPS](https://img.shields.io/badge/COFPS_Certified-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white)
-![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified%20Large%20Language%20Model%20Security%20Expert-009688?style=for-the-badge)
 **Operating Systems**
 
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
@@ -129,27 +119,30 @@ class CyberSecurityResearcher:
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-000000?style=for-the-badge&logo=amazon-ec2&logoColor=white)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## ⚡ Skill Level
 
 <div align="center">
+
 | Domain | Certification / Status | Level |
 |:-------|:----------------------|:-----:|
-| AI Security Research | ![](https://img.shields.io/badge/CLLMSE-Certified%20LLM%20Security%20Expert-7C3AED?style=flat-square&logo=openai&logoColor=white) | ▰▰▰▰▱ |
+| AI Security Research | ![](https://img.shields.io/badge/CLLMSE-Certified-7C3AED?style=flat-square&logo=openai&logoColor=white) | ▰▰▰▰▱ |
 | Network Security | ![](https://img.shields.io/badge/NSE--3-Certified-EE3124?style=flat-square&logo=fortinet&logoColor=white) | ▰▰▰▱▱ |
 | Fraud Prevention | ![](https://img.shields.io/badge/COFPS-Certified-2ea44f?style=flat-square&logo=checkmarx&logoColor=white) | ▰▰▰▰▱ |
 | Penetration Testing | ![](https://img.shields.io/badge/Advancing-70A5FD?style=flat-square&logo=hackthebox&logoColor=white) | ▰▰▰▱▱ |
 | Linux / Kali | ![](https://img.shields.io/badge/Intermediate-557C94?style=flat-square&logo=kalilinux&logoColor=white) | ▰▰▰▱▱ |
-| Hardware / IoT | ![](https://img.shields.io/badge/Exploring-E7352C?style=flat-square&logo=espressif&logoColor=white) | ▰▰▱▱▱ |
-| Digital Forensics | ![](https://img.shields.io/badge/Learning-BF91F3?style=flat-square&logo=databricks&logoColor=white) | ▰▰▱▱▱ |
+| Hardware / IoT (ESP32) | ![](https://img.shields.io/badge/Building-E7352C?style=flat-square&logo=espressif&logoColor=white) | ▰▰▰▱▱ |
+| RF / Amateur Radio | ![](https://img.shields.io/badge/Licensed-FF6600?style=flat-square&logo=rss&logoColor=white) | ▰▰▱▱▱ |
 | OSINT | ![](https://img.shields.io/badge/Practising-38BDAE?style=flat-square&logo=duckduckgo&logoColor=white) | ▰▰▰▱▱ |
+
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 📊 GitHub Stats
 
@@ -163,43 +156,19 @@ class CyberSecurityResearcher:
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lesslie-Newbigin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
+<br/>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Lesslie-Newbigin&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://streak-stats.demolab.com)
 
+<br/>
+
+<a href="https://github.com/Lesslie-Newbigin">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lesslie-Newbigin&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE"/>
+</a>
+
 </div>
 
-
-
-![badge](https://img.shields.io/badge/Cybercrime_Awareness-70A5FD?style=flat-square&labelColor=0d1117)
-![badge](https://img.shields.io/badge/Public_Safety-BF91F3?style=flat-square&labelColor=0d1117)
-
-- Promoted national-level cybercrime awareness and safe online practice campaigns
-- Guided citizens through the NCRP official complaint filing process
-- Identified and escalated suspicious online activities to authorities
-- Contributed to digital safety outreach programs across India
-
-</details>
-
-
-
-![badge](https://img.shields.io/badge/Cyber_Investigations-70A5FD?style=flat-square&labelColor=0d1117)
-![badge](https://img.shields.io/badge/Digital_Forensics-BF91F3?style=flat-square&labelColor=0d1117)
-
-- Contributing to district cyber awareness drives and public digital safety campaigns
-- Assisting in community education programs on digital security hygiene
-- Gaining exposure to live cybercrime cases, evidence handling and investigation workflows
-- Supporting law enforcement with technical knowledge of attack patterns
-
-</details>
-
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🚀 Featured Projects
 
@@ -207,15 +176,15 @@ class CyberSecurityResearcher:
 
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
-| **Smart Border Security System** | Laser Sensors · ESP32 · IoT | **Team Lead** (SIDP) — laser virtual fence with real-time breach detection |
-| **CheCore — Offensive Security Tool** | Python · ESP32 · Kali Linux | Red-team toolkit integrating hardware with ethical hacking techniques |
-| **Tamper-Free Evidence System** | Hashing · Cryptography | Kaaval Hackathon — tamper-proof digital evidence for law enforcement |
-| **Digital Twin — Missing Persons ID** | Digital Twin · Forensics | Kaaval Hackathon — AI-assisted identity matching for investigations |
+| **CheCore v13** | Python · ESP32 WROOM-32 · Arduino IDE | CYTRIXX-branded offensive security toolkit — 10 tools, FreeRTOS task design, WiFi/BLE coexistence architecture, OLED SSD1306 UI, captive portal, deauth/beacon-spam/evil-portal modules |
+| **Smart Border Security System** | Laser Sensors · ESP32 · IoT | Team Lead (SIDP) — laser virtual fence with real-time breach detection |
+| **Tamper-Free Evidence System** | Hashing · Cryptography | Kaaval Hackathon — tamper-proof digital evidence integrity system |
+| **Digital Twin — Missing Persons ID** | Digital Twin · Forensics | Kaaval Hackathon — AI-assisted identity matching prototype |
 | **AI Traffic Monitoring System** | Computer Vision · AI | Kaaval Hackathon — real-time traffic violation detection via AI cameras |
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🏆 Achievements
 
@@ -223,24 +192,25 @@ class CyberSecurityResearcher:
 
 | | Achievement | Details |
 |:---:|:------------|:--------|
-| ✅ | **CLLMSE - Certified LLM Security Expert** | LLM security, Failsafe Mechanism |
+| ✅ | **CLLMSE — Certified LLM Security Expert** | LLM security and failsafe mechanisms |
 | ✅ | **COFPS — Certified Online Fraud Prevention Specialist** | Fraud detection, threat analysis and prevention |
 | ✅ | **Fortinet NSE-3 FCA — Network Security Expert** | Enterprise threat landscape and security architecture |
 | ✅ | **10+ Professional Certifications** | UNITAR · HP — incl. Lean Six Sigma AI Yellow Belt |
+| ✅ | **HAM Amateur Radio License** | RF fundamentals and signal analysis |
 | ⚔️ | **Kaaval Hackathon — 3 Projects** | Cybersecurity · Digital Forensics · AI domains |
+| 🔧 | **CheCore v13 Shipped** | Production-grade ESP32 offensive security toolkit under CYTRIXX |
 | 🔄 | **CEH — In Progress** | EC-Council Certified Ethical Hacker |
-| 🔄 | **HAM Radio License — In Progress** | RF security and signal analysis |
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🧠 Learning Roadmap
 
 ```
 CEH (EC-Council)              ->  Recon, Scanning, Exploitation, Post-Exploit, Reporting
 Fortinet NSE 4-7 Path         ->  FortiGate, FortiAnalyzer, FortiSIEM, Advanced Threats
-HAM / Amateur Radio License   ->  RF Security, SDR, Signal Analysis, Hardware Hacking
+Amateur Radio / SDR           ->  RF Security, SDR, Signal Analysis, Hardware Hacking
 Advanced Penetration Testing  ->  Web App, API, Network Pivoting, Active Directory
 Firmware Reverse Engineering  ->  ESP32, JTAG, UART, Binwalk, Ghidra, Radare2
 Protocol and Packet Analysis  ->  Wireshark, Scapy, Crafted Payloads, IDS/IPS Evasion
@@ -248,7 +218,7 @@ AI in Cybersecurity           ->  Anomaly Detection, LLM Security, AI Threat Int
 Digital Forensics             ->  Evidence Handling, Chain of Custody, Memory Analysis
 ```
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 📬 Connect
 
