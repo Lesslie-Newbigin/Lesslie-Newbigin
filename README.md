@@ -34,6 +34,7 @@ class CyberSecurityResearcher:
 
     certifications = [
         "[DONE] COFPS - Certified Online Fraud Prevention Specialist",
+        "[DONE] CLLMSE- Certified LLM security Expert",
         "[DONE] Fortinet NSE-3 FCA - Network Security Expert",
         "[DONE] Lean Six Sigma AI Yellow Belt (UNITAR)",
         "[DONE] 10+ Certs - UNITAR, HP & Partners",
@@ -75,6 +76,8 @@ class CyberSecurityResearcher:
 
 [![CERTS](https://img.shields.io/badge/10%2B_Certifications-UNITAR_%7C_HP_%7C_Partners-0075ca?style=for-the-badge&logo=coursera&logoColor=white)](https://github.com/Lesslie-Newbigin)
 
+![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified%20Large%20Language%20Model%20Security%20Expert-009688?style=for-the-badge)
+
 ### In Progress
 
 [![CEH](https://img.shields.io/badge/CEH-Certified_Ethical_Hacker_%7C_EC--Council-7B2FBE?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/Lesslie-Newbigin)
@@ -108,7 +111,7 @@ class CyberSecurityResearcher:
 
 ![Fortinet](https://img.shields.io/badge/Fortinet_NSE--3-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
 ![COFPS](https://img.shields.io/badge/COFPS_Certified-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white)
-
+![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified%20Large%20Language%20Model%20Security%20Expert-009688?style=for-the-badge)
 **Operating Systems**
 
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
@@ -134,17 +137,16 @@ class CyberSecurityResearcher:
 ## ⚡ Skill Level
 
 <div align="center">
-
-| Domain | Status | Level |
-|:-------|:-------|:-----:|
-| Network Security | ![](https://img.shields.io/badge/NSE--3_Certified-EE3124?style=flat-square&logo=fortinet&logoColor=white) | ▰▰▰▱▱ |
-| Fraud Prevention | ![](https://img.shields.io/badge/COFPS_Certified-2ea44f?style=flat-square&logo=checkmarx&logoColor=white) | ▰▰▰▰▱ |
+| Domain | Certification / Status | Level |
+|:-------|:----------------------|:-----:|
+| AI Security Research | ![](https://img.shields.io/badge/CLLMSE-Certified%20LLM%20Security%20Expert-7C3AED?style=flat-square&logo=openai&logoColor=white) | ▰▰▰▰▱ |
+| Network Security | ![](https://img.shields.io/badge/NSE--3-Certified-EE3124?style=flat-square&logo=fortinet&logoColor=white) | ▰▰▰▱▱ |
+| Fraud Prevention | ![](https://img.shields.io/badge/COFPS-Certified-2ea44f?style=flat-square&logo=checkmarx&logoColor=white) | ▰▰▰▰▱ |
 | Penetration Testing | ![](https://img.shields.io/badge/Advancing-70A5FD?style=flat-square&logo=hackthebox&logoColor=white) | ▰▰▰▱▱ |
 | Linux / Kali | ![](https://img.shields.io/badge/Intermediate-557C94?style=flat-square&logo=kalilinux&logoColor=white) | ▰▰▰▱▱ |
 | Hardware / IoT | ![](https://img.shields.io/badge/Exploring-E7352C?style=flat-square&logo=espressif&logoColor=white) | ▰▰▱▱▱ |
 | Digital Forensics | ![](https://img.shields.io/badge/Learning-BF91F3?style=flat-square&logo=databricks&logoColor=white) | ▰▰▱▱▱ |
 | OSINT | ![](https://img.shields.io/badge/Practising-38BDAE?style=flat-square&logo=duckduckgo&logoColor=white) | ▰▰▰▱▱ |
-
 </div>
 
 ---
@@ -177,7 +179,6 @@ class CyberSecurityResearcher:
 
 ![badge](https://img.shields.io/badge/Cybercrime_Awareness-70A5FD?style=flat-square&labelColor=0d1117)
 ![badge](https://img.shields.io/badge/Public_Safety-BF91F3?style=flat-square&labelColor=0d1117)
-![badge](https://img.shields.io/badge/NCRP_Portal-38BDAE?style=flat-square&labelColor=0d1117)
 
 - Promoted national-level cybercrime awareness and safe online practice campaigns
 - Guided citizens through the NCRP official complaint filing process
@@ -190,7 +191,6 @@ class CyberSecurityResearcher:
 
 ![badge](https://img.shields.io/badge/Cyber_Investigations-70A5FD?style=flat-square&labelColor=0d1117)
 ![badge](https://img.shields.io/badge/Digital_Forensics-BF91F3?style=flat-square&labelColor=0d1117)
-![badge](https://img.shields.io/badge/Law_Enforcement_Support-EE3124?style=flat-square&labelColor=0d1117)
 
 - Contributing to district cyber awareness drives and public digital safety campaigns
 - Assisting in community education programs on digital security hygiene
@@ -223,12 +223,11 @@ class CyberSecurityResearcher:
 
 | | Achievement | Details |
 |:---:|:------------|:--------|
+| ✅ | **CLLMSE - Certified LLM Security Expert** | LLM security, Failsafe Mechanism |
 | ✅ | **COFPS — Certified Online Fraud Prevention Specialist** | Fraud detection, threat analysis and prevention |
 | ✅ | **Fortinet NSE-3 FCA — Network Security Expert** | Enterprise threat landscape and security architecture |
 | ✅ | **10+ Professional Certifications** | UNITAR · HP — incl. Lean Six Sigma AI Yellow Belt |
 | ⚔️ | **Kaaval Hackathon — 3 Projects** | Cybersecurity · Digital Forensics · AI domains |
-| 🤝 | **NCRP National Volunteer** | Active since May 2025 |
-| 🚔 | **Tiruppur Cyber Crime Wing** | Active since Dec 2025 |
 | 🔄 | **CEH — In Progress** | EC-Council Certified Ethical Hacker |
 | 🔄 | **HAM Radio License — In Progress** | RF security and signal analysis |
 
