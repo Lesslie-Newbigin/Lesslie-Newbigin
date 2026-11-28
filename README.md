@@ -1,238 +1,207 @@
-<div align="center">
+# LESSLIE NEWBIGIN
+### Cybersecurity Student | Security Research Enthusiast | Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=LESSLIE%20NEWBIGIN&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Cybersecurity%20Researcher%20%7C%20Ethical%20Hacker%20%7C%20IoT%20Security%20Builder&descAlignY=58&descSize=16" width="100%"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Digital+Forensics+%7C+CTI;Exploring+AI+%26+Application+Security;Learning+by+Building+%7C+Researching+%7C+Experimenting" alt="Typing introduction"/>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=800&lines=COFPS+Certified+%7C+Fortinet+NSE-3+FCA;CLLMSE+%7C+Certified+LLM+Security+Expert;Ethical+Hacker+%7C+Penetration+Tester;Building+CheCore+%E2%80%94+ESP32+Offensive+Security+Toolkit)](https://readme-typing-svg.demolab.com)
+<p align="center">
+  <a href="https://github.com/Lesslie-Newbigin">
+    <img src="https://img.shields.io/badge/GitHub-Lesslie--Newbigin-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-0A66C2?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Location-Coimbatore%2C%20India-2E8B57?style=flat-square" alt="Location"/>
+  <img src="https://img.shields.io/badge/Status-Undergraduate-8A2BE2?style=flat-square" alt="Status"/>
+</p>
 
-<br/>
+---
 
-![Profile Views](https://komarev.com/ghpvc/?username=Lesslie-Newbigin&color=70a5fd&style=for-the-badge&label=PROFILE+VIEWS)
-&nbsp;
-![Followers](https://img.shields.io/github/followers/Lesslie-Newbigin?style=for-the-badge&color=bf91f3&labelColor=0d1117&label=FOLLOWERS)
-&nbsp;
-![Stars](https://img.shields.io/github/stars/Lesslie-Newbigin?style=for-the-badge&color=38BDAE&labelColor=0d1117&label=STARS)
+## About
 
-</div>
+I am a **B.E. Computer Science and Engineering (Cybersecurity) undergraduate** at CMS College of Engineering and Technology, Coimbatore, interested in understanding how digital systems work, how vulnerabilities emerge, and how technology can be made more secure.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+My interests span cybersecurity research, digital forensics, cyber threat intelligence, OSINT, application security, and the intersection of artificial intelligence and security.
 
-## 👾 About Me
+I believe in learning through practical experimentation, building projects, understanding underlying technologies, and continuously improving my technical foundations.
 
-<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+**Current interests**
+- Digital Forensics and Incident Response (DFIR)
+- Cyber Threat Intelligence (CTI)
+- Open-Source Intelligence (OSINT)
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- AI and Large Language Model Security
+- Embedded Systems and IoT Security
 
-```python
-#!/usr/bin/env python3
+---
 
-class CyberSecurityResearcher:
+## Technical Interests & Tools
 
-    identity = {
-        "name"     : "Lesslie Newbigin",
-        "alias"    : "0xLesslie",
-        "location" : "Tamil Nadu, India",
-        "contact"  : "lessliehkrl@gmail.com",
-    }
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,flutter,dart,arduino,linux,git,github,vscode&perline=6" alt="Technology icons"/>
+</p>
 
-    certifications = [
-        "[DONE] COFPS  - Certified Online Fraud Prevention Specialist",
-        "[DONE] CLLMSE - Certified LLM Security Expert",
-        "[DONE] Fortinet NSE-3 FCA - Network Security Expert",
-        "[DONE] Lean Six Sigma AI Yellow Belt (UNITAR & HP)",
-        "[DONE] HAM Amateur Radio License",
-        "[DONE] 10+ Certs - UNITAR, HP & Partners",
-        "[WIP]  CEH - Certified Ethical Hacker (EC-Council)",
-    ]
+| Area | Interests |
+|---|---|
+| Programming | Python, C, C++, Dart |
+| Cybersecurity | Security fundamentals, VAPT, OSINT |
+| Digital Forensics | Evidence integrity, investigation workflows |
+| Networking | Network fundamentals, packet analysis |
+| Embedded Systems | ESP32, Arduino, IoT |
+| AI Security | LLM security, prompt injection, threat analysis |
+| Development | Flutter, Supabase, Git, GitHub |
 
-    toolkit = [
-        "Kali Linux", "Burp Suite", "Nmap",
-        "Wireshark", "Metasploit", "ESP32",
-    ]
+*This section represents technologies and areas I explore; it is not a claim of professional proficiency in every listed tool.*
 
-    currently_building = "CheCore v13 - ESP32 Offensive Security Toolkit (CYTRIXX)"
+---
 
-    def motto(self):
-        return "Learn -> Enumerate -> Exploit -> Patch -> Repeat"
+## Featured Projects
 
+Projects demonstrating my interests in cybersecurity, embedded systems, digital investigation, and applied AI.
 
-if __name__ == "__main__":
-    me = CyberSecurityResearcher()
-    print(me.motto())
-```
+### 01. CheCore — Embedded Cybersecurity Toolkit
 
-<br clear="right"/>
+**Stack:** ESP32 · Python · Arduino IDE · OLED SSD1306
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+A CYTRIXX-branded embedded security project exploring an ESP32-based portable cybersecurity toolkit.
 
-## 🏅 Certifications
+- Menu-driven OLED interface.
+- Button-based hardware interaction.
+- ESP32 development and embedded programming.
+- Wi-Fi and Bluetooth-related security experimentation.
+- Modular firmware design.
 
-<div align="center">
+**Repository:** [Explore CheCore](https://github.com/Lesslie-Newbigin)
 
-### ✅ Completed
+### 02. CAMPUSSYNC — Academic Management Application
 
-[![COFPS](https://img.shields.io/badge/COFPS-Certified_Online_Fraud_Prevention_Specialist-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Lesslie-Newbigin)
-[![CLLMSE](https://img.shields.io/badge/CLLMSE-Certified_LLM_Security_Expert-009688?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Lesslie-Newbigin)
-[![NSE3](https://img.shields.io/badge/Fortinet_NSE--3_FCA-Network_Security_Expert-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://github.com/Lesslie-Newbigin)
-[![HAM](https://img.shields.io/badge/HAM_Radio-Licensed_Amateur_Operator-FF6600?style=for-the-badge&logo=rss&logoColor=white)](https://github.com/Lesslie-Newbigin)
-[![UNITAR](https://img.shields.io/badge/Lean_Six_Sigma_AI-Yellow_Belt_%7C_UNITAR-f5a623?style=for-the-badge&logo=academia&logoColor=black)](https://github.com/Lesslie-Newbigin)
-[![CERTS](https://img.shields.io/badge/10%2B_Certifications-UNITAR_%7C_HP_%7C_Partners-0075ca?style=for-the-badge&logo=coursera&logoColor=white)](https://github.com/Lesslie-Newbigin)
+**Stack:** Flutter · Dart · Supabase · PostgreSQL
 
-### 🔄 In Progress
+A centralized academic management application designed to organize student, faculty, and administrative workflows.
 
-[![CEH](https://img.shields.io/badge/CEH-Certified_Ethical_Hacker_%7C_EC--Council-7B2FBE?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/Lesslie-Newbigin)
+- Role-based application experience.
+- Academic announcements and study materials.
+- Assignment creation and submissions.
+- Supabase authentication and database integration.
+- Material 3 interface with light and dark themes.
 
-</div>
+**Repository:** [Explore CAMPUSSYNC](https://github.com/Lesslie-Newbigin)
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+### 03. Smart Border Security System
 
-## 🛠️ Tech Arsenal
+**Stack:** ESP32 · Laser Sensors · IoT
 
-<div align="center">
+A team project exploring a laser-based virtual boundary system with real-time intrusion detection.
 
-**Languages & Scripting**
+- Laser-based boundary monitoring.
+- Sensor-driven event detection.
+- Embedded system integration.
+- Team leadership and project coordination.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+### 04. Tamper-Free Digital Evidence System
 
-**Offensive Security Tools**
+**Domain:** Digital Forensics · Cryptography
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+A Kaaval Hackathon project exploring digital evidence integrity and tamper detection.
 
-**Operating Systems**
+- Cryptographic hashing concepts.
+- Evidence integrity verification.
+- Digital evidence protection workflows.
 
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+### 05. Digital Twin — Missing Persons Identification
 
-**Networking & Protocols**
+**Domain:** Digital Forensics · Digital Twin · AI
 
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-005571?style=for-the-badge&logo=cisco&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS-FF6C37?style=for-the-badge&logo=cloudflare&logoColor=white)
-![HTTP/S](https://img.shields.io/badge/HTTP%2FS-005AF0?style=for-the-badge&logo=http&logoColor=white)
+A hackathon prototype exploring digital-twin concepts and AI-assisted identity matching for missing-person identification.
 
-**Hardware & IoT**
+### 06. AI Traffic Monitoring System
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-000000?style=for-the-badge&logo=amazon-ec2&logoColor=white)
+**Domain:** Artificial Intelligence · Computer Vision
 
-</div>
+A hackathon project exploring AI-assisted traffic monitoring and potential traffic violation detection through camera-based analysis.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+---
 
-## ⚡ Skill Level
+## Certifications & Learning Achievements
 
-<div align="center">
+| Certification / Achievement | Focus |
+|---|---|
+| CLLMSE — Certified LLM Security Expert | LLM security and safeguards |
+| COFPS — Certified Online Fraud Prevention Specialist | Online fraud detection and prevention |
+| Fortinet NSE 3 / FCA | Network security fundamentals |
+| Lean Six Sigma AI Yellow Belt | Process improvement and AI |
+| HAM Amateur Radio License | Radio communication and RF fundamentals |
 
-| Domain | Certification / Status | Level |
-|:-------|:----------------------|:-----:|
-| AI Security Research | ![](https://img.shields.io/badge/CLLMSE-Certified-7C3AED?style=flat-square&logo=openai&logoColor=white) | ▰▰▰▰▱ |
-| Network Security | ![](https://img.shields.io/badge/NSE--3-Certified-EE3124?style=flat-square&logo=fortinet&logoColor=white) | ▰▰▰▱▱ |
-| Fraud Prevention | ![](https://img.shields.io/badge/COFPS-Certified-2ea44f?style=flat-square&logo=checkmarx&logoColor=white) | ▰▰▰▰▱ |
-| Penetration Testing | ![](https://img.shields.io/badge/Advancing-70A5FD?style=flat-square&logo=hackthebox&logoColor=white) | ▰▰▰▱▱ |
-| Linux / Kali | ![](https://img.shields.io/badge/Intermediate-557C94?style=flat-square&logo=kalilinux&logoColor=white) | ▰▰▰▱▱ |
-| Hardware / IoT (ESP32) | ![](https://img.shields.io/badge/Building-E7352C?style=flat-square&logo=espressif&logoColor=white) | ▰▰▰▱▱ |
-| RF / Amateur Radio | ![](https://img.shields.io/badge/Licensed-FF6600?style=flat-square&logo=rss&logoColor=white) | ▰▰▱▱▱ |
-| OSINT | ![](https://img.shields.io/badge/Practising-38BDAE?style=flat-square&logo=duckduckgo&logoColor=white) | ▰▰▰▱▱ |
+Additional learning through technical courses, cybersecurity activities, hackathons, and independent projects.
 
-</div>
+---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+## Hackathons & Technical Activities
 
-## 📊 GitHub Stats
+**Kaaval Hackathon**
 
-<div align="center">
+Explored project ideas across three domains:
 
-<a href="https://github.com/Lesslie-Newbigin">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lesslie-Newbigin&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-&nbsp;
-<a href="https://github.com/Lesslie-Newbigin">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lesslie-Newbigin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
+- Digital evidence integrity.
+- Missing-person identification.
+- AI-assisted traffic monitoring.
 
-<br/>
+**Cybersecurity Project Development**
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Lesslie-Newbigin&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://streak-stats.demolab.com)
+Building practical knowledge through embedded systems, application development, security concepts, and hands-on experimentation.
 
-<br/>
+---
 
-<a href="https://github.com/Lesslie-Newbigin">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lesslie-Newbigin&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE"/>
-</a>
+## Current Learning Roadmap
 
-</div>
+| Domain | Areas of Exploration |
+|---|---|
+| Ethical Hacking | Reconnaissance, scanning, vulnerability analysis, reporting |
+| Network Security | TCP/IP, packet analysis, IDS/IPS fundamentals |
+| Digital Forensics | Evidence acquisition, chain of custody, memory analysis |
+| Firmware Security | ESP32, UART, JTAG, firmware analysis |
+| AI Security | Prompt injection, LLM vulnerabilities, AI threat intelligence |
+| Application Security | Web security, API security, authentication testing |
+| Threat Intelligence | OSINT, IOC analysis, threat research |
+| Radio Security | RF fundamentals, SDR and signal analysis |
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+---
 
-## 🚀 Featured Projects
+## GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lesslie-Newbigin&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE" alt="GitHub contribution activity graph"/>
+</p>
 
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| **CheCore v13** | Python · ESP32 WROOM-32 · Arduino IDE | CYTRIXX-branded offensive security toolkit — 10 tools, FreeRTOS task design, WiFi/BLE coexistence architecture, OLED SSD1306 UI, captive portal, deauth/beacon-spam/evil-portal modules |
-| **Smart Border Security System** | Laser Sensors · ESP32 · IoT | Team Lead (SIDP) — laser virtual fence with real-time breach detection |
-| **Tamper-Free Evidence System** | Hashing · Cryptography | Kaaval Hackathon — tamper-proof digital evidence integrity system |
-| **Digital Twin — Missing Persons ID** | Digital Twin · Forensics | Kaaval Hackathon — AI-assisted identity matching prototype |
-| **AI Traffic Monitoring System** | Computer Vision · AI | Kaaval Hackathon — real-time traffic violation detection via AI cameras |
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lesslie-Newbigin&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lesslie-Newbigin&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
 
-</div>
+---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+## Connect With Me
 
-## 🏆 Achievements
+<p align="center">
+  <a href="https://www.linkedin.com/in/lesslie-newbigin-1969ba357">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Lesslie-Newbigin">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://lesslie-newbigin.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-70A5FD?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:lessliehkrl@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-<div align="center">
+---
 
-| | Achievement | Details |
-|:---:|:------------|:--------|
-| ✅ | **CLLMSE — Certified LLM Security Expert** | LLM security and failsafe mechanisms |
-| ✅ | **COFPS — Certified Online Fraud Prevention Specialist** | Fraud detection, threat analysis and prevention |
-| ✅ | **Fortinet NSE-3 FCA — Network Security Expert** | Enterprise threat landscape and security architecture |
-| ✅ | **10+ Professional Certifications** | UNITAR · HP — incl. Lean Six Sigma AI Yellow Belt |
-| ✅ | **HAM Amateur Radio License** | RF fundamentals and signal analysis |
-| ⚔️ | **Kaaval Hackathon — 3 Projects** | Cybersecurity · Digital Forensics · AI domains |
-| 🔧 | **CheCore v13 Shipped** | Production-grade ESP32 offensive security toolkit under CYTRIXX |
-| 🔄 | **CEH — In Progress** | EC-Council Certified Ethical Hacker |
+<p align="center">
+  <i>Learn continuously. Build practically. Investigate responsibly.</i>
+</p>
 
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🧠 Learning Roadmap
-
-```
-CEH (EC-Council)              ->  Recon, Scanning, Exploitation, Post-Exploit, Reporting
-Fortinet NSE 4-7 Path         ->  FortiGate, FortiAnalyzer, FortiSIEM, Advanced Threats
-Amateur Radio / SDR           ->  RF Security, SDR, Signal Analysis, Hardware Hacking
-Advanced Penetration Testing  ->  Web App, API, Network Pivoting, Active Directory
-Firmware Reverse Engineering  ->  ESP32, JTAG, UART, Binwalk, Ghidra, Radare2
-Protocol and Packet Analysis  ->  Wireshark, Scapy, Crafted Payloads, IDS/IPS Evasion
-AI in Cybersecurity           ->  Anomaly Detection, LLM Security, AI Threat Intelligence
-Digital Forensics             ->  Evidence Handling, Chain of Custody, Memory Analysis
-```
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 📬 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesslie-newbigin-1969ba357)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=70a5fd)](https://lesslie-newbigin.github.io)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lessliehkrl@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lesslie-Newbigin)
-
-<br/>
-
-*"The quieter you become, the more you are able to hear." — Kali Linux motto*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=twinkling" width="100%"/>
+<p align="center">
+  <sub>Designed and maintained by Lesslie Newbigin · India</sub>
+</p>
