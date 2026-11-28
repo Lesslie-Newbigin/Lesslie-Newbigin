@@ -70,7 +70,7 @@ A CYTRIXX-branded embedded security project exploring an ESP32-based portable cy
 - Wi-Fi and Bluetooth-related security experimentation.
 - Modular firmware design.
 
-**Repository:** [Explore CheCore]((https://github.com/Lesslie-Newbigin/CheCore))
+**Repository:** [Explore CheCore](https://github.com/Lesslie-Newbigin/CheCore)
 
 ### 02. CAMPUSSYNC — Academic Management Application
 
