@@ -84,7 +84,7 @@ A centralized academic management application designed to organize student, facu
 - Supabase authentication and database integration.
 - Material 3 interface with light and dark themes.
 
-**Repository:** [Explore CAMPUSSYNC](https://github.com/Lesslie-Newbigin)
+**Repository:** [Explore CAMPUSSYNC](https://github.com/Lesslie-Newbigin/CAMPUSSYNC)
 
 ### 03. Smart Border Security System
 
