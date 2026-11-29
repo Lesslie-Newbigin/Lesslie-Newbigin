@@ -130,11 +130,10 @@ Only accessible portfolio evidence is listed below. No credential identifiers or
 
 ## Hackathons and Activities
 
-- **Smart India Hackathon 2026** — ECDAT (SIH26164) is an identified team concept for Team HackOrbit. No public implementation or verified ranking/award evidence is available here.
-- **Kaaval Hackathon** — portfolio identifies tamper-free evidence, missing-person identification, and traffic-monitoring concepts. Public repositories and final placement evidence are not available.
-- **SIDP / academic project activity** — the portfolio describes Lesslie as team lead for a Smart Border Security System concept.
+- **Smart India Hackathon 2026** — ECDAT (SIH26164) is an identified team concept for Team HackOrbit.
+- **Kaaval Hackathon** —tamper-free evidence, missing-person identification, and traffic-monitoring concepts. Public repositories and final placement evidence will be published soon
+- **SIDP / academic project activity** — as team lead for a Smart Border Security System concept.
 
-Community memberships and awards will be listed only after supporting public evidence is available.
 
 ---
 
