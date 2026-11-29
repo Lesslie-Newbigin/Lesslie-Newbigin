@@ -118,13 +118,13 @@ Only accessible portfolio evidence is listed below. No credential identifiers or
 |:--|:--|:--|
 | Fortinet NSE 3 (FCA) | Fortinet | Completed |
 | COFPS | Certified Online Fraud Prevention Specialist | Completed |
-| Lean Six Sigma AI Yellow Belt | UNITAR / HP program evidence | Completed |
+| Lean Six Sigma AI Yellow Belt | SPARENGEWINN Academy | Completed |
 | UNITAR & HP learning programs | Portfolio lists cybersecurity and AI programs, including the Yellow Belt | Completed |
 | Ethical Hacking Masterclass | Cydenium — April 2026 shown on portfolio | Completed |
+|Certified LLM Security Proffessional(CLLMSP)|RED TEAM LEADERS|completed|
 | Amateur Radio License | Restricted Grade — portfolio indicates in progress | In progress |
 | Certified Ethical Hacker (CEH) | EC-Council — portfolio indicates in progress | In progress |
 
-CLLMSE, HAM license completion, and any additional certifications are not listed as completed until credential evidence is available.
 
 ---
 
